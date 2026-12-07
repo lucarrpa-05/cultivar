@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-06T17:54:22.530Z",
-  "date": "2026-12-06",
-  "durationMs": 31434,
+  "generatedAt": "2026-12-07T22:54:20.716Z",
+  "date": "2026-12-07",
+  "durationMs": 30689,
   "sourcesRun": 64,
-  "sourcesOk": 60,
-  "sourcesFailed": 4,
+  "sourcesOk": 61,
+  "sourcesFailed": 3,
   "totals": {
-    "fetched": 4350,
-    "kept": 366,
-    "uniqueAfterDedupe": 361,
+    "fetched": 4979,
+    "kept": 362,
+    "uniqueAfterDedupe": 360,
     "tooOldToQueue": 21,
-    "newToQueue": 112,
-    "alreadyKnown": 228,
+    "newToQueue": 236,
+    "alreadyKnown": 103,
     "queueTotal": 625,
     "queueFresh": 600,
     "expired": 0,
     "archiveExpired": 0,
-    "cappedOff": 112
+    "cappedOff": 236
   },
   "byDomain": {
-    "ai": 197,
-    "css": 82,
-    "hist": 53,
-    "niche": 51,
-    "bio": 51,
+    "ai": 178,
+    "css": 92,
+    "hist": 66,
+    "bio": 52,
     "econ": 51,
-    "physics": 50,
-    "phil": 29,
+    "niche": 51,
+    "physics": 42,
+    "phil": 31,
     "poli": 20,
-    "math": 16
+    "math": 17
   },
   "byKind": {
-    "paper": 261,
-    "news": 167,
+    "paper": 255,
+    "news": 163,
     "blog": 112,
-    "onthisday": 46,
+    "onthisday": 56,
     "wiki": 14
   },
   "byLang": {
-    "en": 541,
-    "es": 59
+    "en": 538,
+    "es": 62
   },
   "flagged": [
     "n-category-cafe",
@@ -53,7 +53,7 @@
       "url": "https://3quarksdaily.com/feed",
       "fetched": 20,
       "kept": 5,
-      "ms": 457,
+      "ms": 380,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "url": "https://aeon.co/feed.rss",
       "fetched": 20,
       "kept": 6,
-      "ms": 161,
+      "ms": 127,
       "error": null
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://www.alignmentforum.org/feed.xml",
       "fetched": 10,
       "kept": 6,
-      "ms": 288,
+      "ms": 94,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://mathvoices.ams.org/featurecolumn/feed/",
       "fetched": 10,
       "kept": 4,
-      "ms": 502,
+      "ms": 325,
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
       "fetched": 292,
       "kept": 8,
-      "ms": 77,
+      "ms": 26,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "url": "https://feeds.aps.org/rss/recent/physics.xml",
       "fetched": 100,
       "kept": 6,
-      "ms": 498,
+      "ms": 237,
       "error": null
     },
     {
@@ -113,7 +113,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/science",
       "fetched": 20,
       "kept": 6,
-      "ms": 126,
+      "ms": 21,
       "error": null
     },
     {
@@ -121,33 +121,30 @@
       "name": "arXiv cs.CL",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/cs.CL",
-      "fetched": 10,
+      "fetched": 141,
       "kept": 10,
-      "ms": 3018,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 720,
+      "error": null
     },
     {
       "id": "arxiv-cs-lg",
       "name": "arXiv cs.LG",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/cs.LG",
-      "fetched": 12,
+      "fetched": 371,
       "kept": 12,
-      "ms": 3639,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 172,
+      "error": null
     },
     {
       "id": "arxiv-cs-ma",
       "name": "arXiv cs.MA (multi-agent)",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/cs.MA",
-      "fetched": 10,
+      "fetched": 19,
       "kept": 8,
-      "ms": 3057,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 802,
+      "error": null
     },
     {
       "id": "arxiv-cs-si",
@@ -156,64 +153,58 @@
       "url": "https://rss.arxiv.org/rss/cs.SI",
       "fetched": 10,
       "kept": 8,
-      "ms": 3094,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 805,
+      "error": null
     },
     {
       "id": "arxiv-econ-em",
       "name": "arXiv econ.EM (econometrics)",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/econ.EM",
-      "fetched": 10,
+      "fetched": 12,
       "kept": 6,
-      "ms": 3198,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 804,
+      "error": null
     },
     {
       "id": "arxiv-econ-gn",
       "name": "arXiv econ.GN (general economics)",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/econ.GN",
-      "fetched": 10,
-      "kept": 6,
-      "ms": 3062,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "fetched": 4,
+      "kept": 4,
+      "ms": 804,
+      "error": null
     },
     {
       "id": "arxiv-math-ho",
       "name": "arXiv math.HO (history & overview)",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/math.HO",
-      "fetched": 10,
-      "kept": 6,
-      "ms": 3182,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "fetched": 2,
+      "kept": 2,
+      "ms": 804,
+      "error": null
     },
     {
       "id": "arxiv-physics-soc",
       "name": "arXiv physics.soc-ph",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/physics.soc-ph",
-      "fetched": 10,
+      "fetched": 9,
       "kept": 8,
-      "ms": 3051,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 805,
+      "error": null
     },
     {
       "id": "arxiv-q-bio-pe",
       "name": "arXiv q-bio.PE (populations & evolution)",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/q-bio.PE",
-      "fetched": 10,
-      "kept": 5,
-      "ms": 3056,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "fetched": 3,
+      "kept": 3,
+      "ms": 806,
+      "error": null
     },
     {
       "id": "arxiv-q-elections",
@@ -222,7 +213,7 @@
       "url": "https://export.arxiv.org/api/query?search_query=(all:election+OR+all:polarization+OR+all:%22opinion+dynamics%22)+AND+(all:simulation+OR+all:%22agent-based%22)&sortBy=submittedDate&sortOrder=descending&max_results=8",
       "fetched": 8,
       "kept": 8,
-      "ms": 3472,
+      "ms": 19909,
       "error": null
     },
     {
@@ -232,7 +223,7 @@
       "url": "https://export.arxiv.org/api/query?search_query=all:%22double+descent%22+OR+all:%22benign+overfitting%22+OR+all:%22lottery+ticket%22+OR+all:grokking&sortBy=submittedDate&sortOrder=descending&max_results=10",
       "fetched": 10,
       "kept": 10,
-      "ms": 3386,
+      "ms": 3360,
       "error": null
     },
     {
@@ -242,7 +233,7 @@
       "url": "https://export.arxiv.org/api/query?search_query=all:%22large+language+model%22+AND+(all:%22agent-based%22+OR+all:%22social+simulation%22+OR+all:%22generative+agents%22)&sortBy=submittedDate&sortOrder=descending&max_results=10",
       "fetched": 10,
       "kept": 10,
-      "ms": 3530,
+      "ms": 3424,
       "error": null
     },
     {
@@ -252,7 +243,7 @@
       "url": "https://export.arxiv.org/api/query?search_query=all:%22scaling+laws%22+OR+all:%22mechanistic+interpretability%22+OR+all:%22sparse+autoencoders%22&sortBy=submittedDate&sortOrder=descending&max_results=8",
       "fetched": 8,
       "kept": 8,
-      "ms": 3368,
+      "ms": 3535,
       "error": null
     },
     {
@@ -262,7 +253,7 @@
       "url": "https://export.arxiv.org/api/query?search_query=all:football+AND+(all:%22expected+goals%22+OR+all:soccer)&sortBy=submittedDate&sortOrder=descending&max_results=8",
       "fetched": 8,
       "kept": 8,
-      "ms": 617,
+      "ms": 440,
       "error": null
     },
     {
@@ -270,11 +261,10 @@
       "name": "arXiv stat.ML",
       "kind": "rss",
       "url": "https://rss.arxiv.org/rss/stat.ML",
-      "fetched": 10,
+      "fetched": 51,
       "kept": 10,
-      "ms": 3056,
-      "error": null,
-      "note": "arXiv RSS empty (weekend) — used the API query"
+      "ms": 799,
+      "error": null
     },
     {
       "id": "atlas-obscura",
@@ -283,7 +273,7 @@
       "url": "https://www.atlasobscura.com/feeds/latest",
       "fetched": 27,
       "kept": 5,
-      "ms": 281,
+      "ms": 177,
       "error": null
     },
     {
@@ -291,9 +281,9 @@
       "name": "BBC Mundo",
       "kind": "rss",
       "url": "https://www.bbc.com/mundo/index.xml",
-      "fetched": 35,
+      "fetched": 34,
       "kept": 4,
-      "ms": 352,
+      "ms": 101,
       "error": null
     },
     {
@@ -303,7 +293,7 @@
       "url": "https://behavioralscientist.org/feed/",
       "fetched": 10,
       "kept": 5,
-      "ms": 375,
+      "ms": 289,
       "error": null
     },
     {
@@ -313,7 +303,7 @@
       "url": "https://conversableeconomist.com/feed/",
       "fetched": 10,
       "kept": 4,
-      "ms": 111,
+      "ms": 49,
       "error": null
     },
     {
@@ -323,7 +313,7 @@
       "url": "https://dailynous.com/feed/",
       "fetched": 10,
       "kept": 4,
-      "ms": 651,
+      "ms": 600,
       "error": null
     },
     {
@@ -333,7 +323,7 @@
       "url": "https://www.damninteresting.com/feed/",
       "fetched": 10,
       "kept": 3,
-      "ms": 246,
+      "ms": 298,
       "error": null
     },
     {
@@ -343,7 +333,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
       "kept": 8,
-      "ms": 189,
+      "ms": 48,
       "error": null
     },
     {
@@ -353,7 +343,7 @@
       "url": "https://elifesciences.org/rss/recent.xml",
       "fetched": 100,
       "kept": 6,
-      "ms": 402,
+      "ms": 327,
       "error": null
     },
     {
@@ -363,7 +353,7 @@
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
       "fetched": 27,
       "kept": 5,
-      "ms": 162,
+      "ms": 205,
       "error": null
     },
     {
@@ -371,10 +361,10 @@
       "name": "Epoch AI",
       "kind": "rss",
       "url": "https://epochai.substack.com/feed",
-      "fetched": 0,
-      "kept": 0,
-      "ms": 115,
-      "error": "HTTP 403 Forbidden"
+      "fetched": 20,
+      "kept": 4,
+      "ms": 83,
+      "error": null
     },
     {
       "id": "futility-closet",
@@ -383,7 +373,7 @@
       "url": "https://www.futilitycloset.com/feed/",
       "fetched": 10,
       "kept": 5,
-      "ms": 640,
+      "ms": 340,
       "error": null
     },
     {
@@ -393,7 +383,7 @@
       "url": "https://research.google/blog/rss/",
       "fetched": 100,
       "kept": 6,
-      "ms": 384,
+      "ms": 307,
       "error": null
     },
     {
@@ -401,9 +391,9 @@
       "name": "Hugging Face blog",
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 928,
+      "fetched": 929,
       "kept": 6,
-      "ms": 137,
+      "ms": 61,
       "error": null
     },
     {
@@ -413,7 +403,7 @@
       "url": "https://www.historytoday.com/feed/rss.xml",
       "fetched": 10,
       "kept": 5,
-      "ms": 351,
+      "ms": 156,
       "error": null
     },
     {
@@ -423,7 +413,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&query=LLM&numericFilters=points%3E100&hitsPerPage=20",
       "fetched": 20,
       "kept": 6,
-      "ms": 503,
+      "ms": 4596,
       "error": null
     },
     {
@@ -431,10 +421,10 @@
       "name": "Import AI (Jack Clark)",
       "kind": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 0,
-      "kept": 0,
-      "ms": 77,
-      "error": "HTTP 403 Forbidden"
+      "fetched": 20,
+      "kept": 4,
+      "ms": 55,
+      "error": null
     },
     {
       "id": "interconnects",
@@ -443,7 +433,7 @@
       "url": "https://www.interconnects.ai/feed",
       "fetched": 20,
       "kept": 4,
-      "ms": 112,
+      "ms": 90,
       "error": null
     },
     {
@@ -453,7 +443,7 @@
       "url": "https://feeds.kottke.org/main",
       "fetched": 60,
       "kept": 4,
-      "ms": 203,
+      "ms": 145,
       "error": null
     },
     {
@@ -463,7 +453,7 @@
       "url": "https://www.lasillavacia.com/rss",
       "fetched": 10,
       "kept": 4,
-      "ms": 203,
+      "ms": 103,
       "error": null
     },
     {
@@ -473,7 +463,7 @@
       "url": "https://marginalrevolution.com/feed",
       "fetched": 15,
       "kept": 6,
-      "ms": 209,
+      "ms": 80,
       "error": null
     },
     {
@@ -483,7 +473,7 @@
       "url": "https://golem.ph.utexas.edu/category/atom10.xml",
       "fetched": 0,
       "kept": 0,
-      "ms": 21712,
+      "ms": 22116,
       "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
@@ -493,7 +483,7 @@
       "url": "https://www.nature.com/nathumbehav.rss",
       "fetched": 8,
       "kept": 8,
-      "ms": 748,
+      "ms": 797,
       "error": null
     },
     {
@@ -503,7 +493,7 @@
       "url": "https://www.nature.com/nature.rss",
       "fetched": 75,
       "kept": 10,
-      "ms": 394,
+      "ms": 186,
       "error": null
     },
     {
@@ -513,7 +503,7 @@
       "url": "https://nautil.us/feed/",
       "fetched": 10,
       "kept": 4,
-      "ms": 185,
+      "ms": 128,
       "error": null
     },
     {
@@ -523,7 +513,7 @@
       "url": "https://back.nber.org/rss/new.xml",
       "fetched": 25,
       "kept": 10,
-      "ms": 365,
+      "ms": 514,
       "error": null
     },
     {
@@ -533,7 +523,7 @@
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1447,
       "kept": 8,
-      "ms": 163,
+      "ms": 83,
       "error": null
     },
     {
@@ -543,7 +533,7 @@
       "url": "https://phys.org/rss-feed/",
       "fetched": 30,
       "kept": 8,
-      "ms": 608,
+      "ms": 250,
       "error": null
     },
     {
@@ -553,7 +543,7 @@
       "url": "https://physicsworld.com/feed/",
       "fetched": 160,
       "kept": 6,
-      "ms": 756,
+      "ms": 438,
       "error": null
     },
     {
@@ -563,7 +553,7 @@
       "url": "https://publicdomainreview.org/rss.xml",
       "fetched": 100,
       "kept": 4,
-      "ms": 662,
+      "ms": 94,
       "error": null
     },
     {
@@ -573,7 +563,7 @@
       "url": "https://api.quantamagazine.org/feed/",
       "fetched": 5,
       "kept": 5,
-      "ms": 525,
+      "ms": 274,
       "error": null
     },
     {
@@ -581,10 +571,10 @@
       "name": "Razón Pública (Colombia)",
       "kind": "rss",
       "url": "https://razonpublica.com/feed/",
-      "fetched": 10,
-      "kept": 4,
-      "ms": 230,
-      "error": null
+      "fetched": 0,
+      "kept": 0,
+      "ms": 50,
+      "error": "not a rss feed (got an HTML page)"
     },
     {
       "id": "sep-new",
@@ -593,7 +583,7 @@
       "url": "https://plato.stanford.edu/rss/sep.xml",
       "fetched": 15,
       "kept": 5,
-      "ms": 165,
+      "ms": 214,
       "error": null
     },
     {
@@ -603,7 +593,7 @@
       "url": "https://simonwillison.net/atom/everything/",
       "fetched": 30,
       "kept": 6,
-      "ms": 127,
+      "ms": 68,
       "error": null
     },
     {
@@ -613,7 +603,7 @@
       "url": "https://www.agenciasinc.es/feed/Ciencia",
       "fetched": 150,
       "kept": 6,
-      "ms": 2033,
+      "ms": 789,
       "error": null
     },
     {
@@ -623,7 +613,7 @@
       "url": "https://soccermatics.medium.com/feed",
       "fetched": 10,
       "kept": 4,
-      "ms": 223,
+      "ms": 127,
       "error": null
     },
     {
@@ -633,7 +623,7 @@
       "url": "https://terrytao.wordpress.com/feed/",
       "fetched": 10,
       "kept": 4,
-      "ms": 164,
+      "ms": 32,
       "error": null
     },
     {
@@ -643,7 +633,7 @@
       "url": "https://theanalyst.com/feed",
       "fetched": 0,
       "kept": 0,
-      "ms": 114,
+      "ms": 37,
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -653,7 +643,7 @@
       "url": "https://thegradient.pub/rss/",
       "fetched": 15,
       "kept": 4,
-      "ms": 1129,
+      "ms": 774,
       "error": null
     },
     {
@@ -663,7 +653,7 @@
       "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{YYYY}/{MM}/{DD}",
       "fetched": 3,
       "kept": 3,
-      "ms": 2690,
+      "ms": 6424,
       "error": null
     },
     {
@@ -671,9 +661,9 @@
       "name": "Wikipedia: on this day",
       "kind": "wiki-onthisday",
       "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/{MM}/{DD}",
-      "fetched": 43,
+      "fetched": 37,
       "kept": 6,
-      "ms": 1072,
+      "ms": 1561,
       "error": null
     },
     {
@@ -681,9 +671,9 @@
       "name": "Wikipedia: tal día como hoy",
       "kind": "wiki-onthisday",
       "url": "https://api.wikimedia.org/feed/v1/wikipedia/es/onthisday/events/{MM}/{DD}",
-      "fetched": 54,
+      "fetched": 139,
       "kept": 4,
-      "ms": 1914,
+      "ms": 4956,
       "error": null
     },
     {
@@ -693,7 +683,7 @@
       "url": "https://www.xataka.com/feedburner.xml",
       "fetched": 30,
       "kept": 3,
-      "ms": 238,
+      "ms": 29,
       "error": null
     }
   ]
