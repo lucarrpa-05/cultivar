@@ -1,6 +1,7 @@
 {
-  "updatedAt": "2026-12-26T15:42:52.031Z",
+  "updatedAt": "2026-12-27T16:12:39.027Z",
   "flagged": [
+    "nature-news",
     "nature-human-behaviour",
     "import-ai",
     "epoch-ai",
@@ -9,16 +10,16 @@
   ],
   "sources": {
     "nature-news": {
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "lastOk": "2026-12-24T16:31:27.779Z",
       "lastKept": 10,
       "lastError": "HTTP 503 Backend is unhealthy",
-      "lastErrorAt": "2026-12-26T15:42:52.031Z",
-      "flagged": false
+      "lastErrorAt": "2026-12-27T16:12:39.027Z",
+      "flagged": true
     },
     "phys-org": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -26,7 +27,7 @@
     },
     "arxiv-stat-ap-football": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": "2026-12-02T06:56:35.463Z",
@@ -34,7 +35,7 @@
     },
     "quanta": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -42,7 +43,7 @@
     },
     "aps-physics": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -50,23 +51,23 @@
     },
     "ars-science": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
       "flagged": false
     },
     "nature-human-behaviour": {
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "lastOk": "2026-12-23T16:39:00.981Z",
       "lastKept": 8,
       "lastError": "HTTP 503 Backend is unhealthy",
-      "lastErrorAt": "2026-12-26T15:42:52.031Z",
+      "lastErrorAt": "2026-12-27T16:12:39.027Z",
       "flagged": true
     },
     "openai-news": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -74,7 +75,7 @@
     },
     "anthropic-news": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -82,7 +83,7 @@
     },
     "elife": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -90,23 +91,23 @@
     },
     "hf-blog": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
       "flagged": false
     },
     "import-ai": {
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 12,
       "lastOk": "2026-12-16T04:20:36.573Z",
       "lastKept": 4,
       "lastError": "HTTP 403 Forbidden",
-      "lastErrorAt": "2026-12-26T15:42:52.031Z",
+      "lastErrorAt": "2026-12-27T16:12:39.027Z",
       "flagged": true
     },
     "google-research": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -114,7 +115,7 @@
     },
     "interconnects": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -122,7 +123,7 @@
     },
     "deepmind-blog": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -130,7 +131,7 @@
     },
     "simon-willison": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -138,23 +139,23 @@
     },
     "physics-world": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
       "flagged": false
     },
     "epoch-ai": {
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 12,
       "lastOk": "2026-12-16T04:20:36.573Z",
       "lastKept": 4,
       "lastError": "HTTP 403 Forbidden",
-      "lastErrorAt": "2026-12-26T15:42:52.031Z",
+      "lastErrorAt": "2026-12-27T16:12:39.027Z",
       "flagged": true
     },
     "terry-tao": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -162,23 +163,23 @@
     },
     "hn-ai": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
       "flagged": false
     },
     "n-category-cafe": {
-      "consecutiveFailures": 49,
+      "consecutiveFailures": 50,
       "lastOk": "2026-11-06T16:46:55.308Z",
       "lastKept": 4,
       "lastError": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-      "lastErrorAt": "2026-12-26T15:42:52.031Z",
+      "lastErrorAt": "2026-12-27T16:12:39.027Z",
       "flagged": true
     },
     "ams-feature": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -186,7 +187,7 @@
     },
     "the-gradient": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -194,7 +195,7 @@
     },
     "alignment-forum": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -202,7 +203,7 @@
     },
     "nber": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 10,
       "lastError": null,
       "lastErrorAt": "2026-12-16T04:20:36.573Z",
@@ -210,7 +211,7 @@
     },
     "soccermatics": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -218,7 +219,7 @@
     },
     "behavioral-scientist": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": "2026-10-28T16:05:30.530Z",
@@ -226,7 +227,7 @@
     },
     "arxiv-cs-lg": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 12,
       "lastError": null,
       "lastErrorAt": null,
@@ -234,23 +235,23 @@
     },
     "conversable-economist": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
       "flagged": false
     },
     "the-analyst": {
-      "consecutiveFailures": 51,
+      "consecutiveFailures": 52,
       "lastOk": "2026-11-04T17:16:21.147Z",
       "lastKept": 4,
       "lastError": "HTTP 403 Forbidden",
-      "lastErrorAt": "2026-12-26T15:42:52.031Z",
+      "lastErrorAt": "2026-12-27T16:12:39.027Z",
       "flagged": true
     },
     "daily-nous": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": "2026-09-23T14:15:11.693Z",
@@ -258,7 +259,7 @@
     },
     "aeon": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -266,7 +267,7 @@
     },
     "marginal-revolution": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -274,7 +275,7 @@
     },
     "arxiv-q-generative-agents": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 10,
       "lastError": null,
       "lastErrorAt": "2026-12-02T06:56:35.463Z",
@@ -282,7 +283,7 @@
     },
     "sep-new": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -290,7 +291,7 @@
     },
     "3-quarks": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -298,7 +299,7 @@
     },
     "wiki-onthisday-en": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -306,7 +307,7 @@
     },
     "history-today": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -314,7 +315,7 @@
     },
     "public-domain-review": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -322,7 +323,7 @@
     },
     "atlas-obscura": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -330,7 +331,7 @@
     },
     "futility-closet": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -338,7 +339,7 @@
     },
     "nautilus": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -346,7 +347,7 @@
     },
     "damn-interesting": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 3,
       "lastError": null,
       "lastErrorAt": "2026-10-21T14:30:08.269Z",
@@ -354,7 +355,7 @@
     },
     "kottke": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": "2026-11-21T16:48:24.643Z",
@@ -362,7 +363,7 @@
     },
     "elpais-ciencia": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
@@ -370,7 +371,7 @@
     },
     "bbc-mundo": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -378,7 +379,7 @@
     },
     "arxiv-cs-cl": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 10,
       "lastError": null,
       "lastErrorAt": null,
@@ -386,7 +387,7 @@
     },
     "la-silla-vacia": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -394,7 +395,7 @@
     },
     "wiki-onthisday-es": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": null,
@@ -402,7 +403,7 @@
     },
     "xataka": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 3,
       "lastError": null,
       "lastErrorAt": null,
@@ -410,7 +411,7 @@
     },
     "arxiv-q-generalization": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 10,
       "lastError": null,
       "lastErrorAt": "2026-12-02T06:56:35.463Z",
@@ -418,7 +419,7 @@
     },
     "razon-publica": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 4,
       "lastError": null,
       "lastErrorAt": "2026-12-16T04:20:36.573Z",
@@ -426,7 +427,7 @@
     },
     "sinc": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -434,7 +435,7 @@
     },
     "wiki-featured-en": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 3,
       "lastError": null,
       "lastErrorAt": null,
@@ -442,7 +443,7 @@
     },
     "arxiv-stat-ml": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 10,
       "lastError": null,
       "lastErrorAt": null,
@@ -450,7 +451,7 @@
     },
     "arxiv-q-scaling": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": "2026-12-02T06:56:35.463Z",
@@ -458,7 +459,7 @@
     },
     "arxiv-q-elections": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": "2026-12-02T06:56:35.463Z",
@@ -466,7 +467,7 @@
     },
     "arxiv-cs-ma": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -474,7 +475,7 @@
     },
     "arxiv-cs-si": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -482,7 +483,7 @@
     },
     "arxiv-physics-soc": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 8,
       "lastError": null,
       "lastErrorAt": null,
@@ -490,7 +491,7 @@
     },
     "arxiv-econ-em": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -498,7 +499,7 @@
     },
     "arxiv-econ-gn": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": null,
@@ -506,7 +507,7 @@
     },
     "arxiv-math-ho": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 6,
       "lastError": null,
       "lastErrorAt": "2026-11-11T17:09:49.389Z",
@@ -514,7 +515,7 @@
     },
     "arxiv-q-bio-pe": {
       "consecutiveFailures": 0,
-      "lastOk": "2026-12-26T15:42:52.031Z",
+      "lastOk": "2026-12-27T16:12:39.027Z",
       "lastKept": 5,
       "lastError": null,
       "lastErrorAt": null,
